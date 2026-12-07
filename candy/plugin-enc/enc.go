@@ -39,8 +39,6 @@ import (
 //go:embed schema/*.cue
 var schemaFS embed.FS
 
-const calver = "2026.182.0001"
-
 // NewProvider builds the enc provider.
 func NewProvider() pb.ProviderServer { return &provider{} }
 
@@ -50,7 +48,7 @@ func NewProvider() pb.ProviderServer { return &provider{} }
 // over OpExecute, not an authored plugin_input, so the schema DOCUMENTS the enc
 // contract (no #*Input def).
 func NewMeta() pb.PluginMetaServer {
-	return sdk.NewMeta(calver,
+	return sdk.NewMeta(
 		[]sdk.ProvidedCapability{{Class: "verb", Word: "enc"}},
 		schemaFS)
 }
