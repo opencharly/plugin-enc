@@ -5,7 +5,7 @@
 // (charly/enc.go).
 //
 // charly's core keeps the DEPLOY-MODEL that surrounds gocryptfs — ResolvedBindMount
-// / ResolveVolumeBacking, the config loader (loadEncryptedVolume), the path/probe
+// / ResolveVolumeBacking, the merged project and per-host read the plan uses (loadEncDeployConfig), the path/probe
 // helpers (encryptedPlainDir / isEncryptedMounted / isEncryptedInitialized /
 // cipherPopulatedPlainEmpty, which the mandatorily-core ResolveVolumeBacking +
 // verifyBindMounts consume synchronously), and the credential store — and its
