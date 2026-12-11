@@ -531,14 +531,13 @@ Helper: `CipherPopulatedPlainEmpty(cipherDir, plainDir)` returns true only when 
 A deployment's `mount:` map takes an encrypted volume directly: an entry with `type: encrypted` and a guest `path` is backed by a gocryptfs cipher directory, with its plaintext at `$CHARLY_RUNTIME_DIR/volume/<name>`.
 
 ```yaml
-my-app:
-  pod:
-    image: my-app
-    mount:
-      vault:
-        path: /vault
-        type: encrypted
+mount:
+  vault:
+    path: /vault
+    type: encrypted
 ```
+
+The block is the deployment's `mount:` map; the rest of the deployment is authored as `/charly-core:deploy` describes.
 
 The mount map is authored in the project, so the encrypted-volume plan reads the MERGED project and per-host deploy tree: `charly config`, `charly start`, `charly stop --unmount` and `charly config mount|unmount|status|passwd` all see the entry, and a plan error is returned rather than read as "nothing encrypted". An entry named in both this map and the per-host `volume:` list is refused.
 
