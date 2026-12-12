@@ -4,8 +4,8 @@ plugin-enc:
             ENCRYPTED-VOLUME (gocryptfs) MECHANICS plugin (C16a) — runs the gocryptfs /
             systemd-run --scope / fusermount3 shell mechanics that mount, unmount,
             initialize (auto-init on charly start), and re-key charly's gocryptfs-backed
-            encrypted volumes. It is the security-sensitive external-command surface carved
-            out of charly core (the former charly/enc.go is DELETED, K-wave 2). The deploy-model
+            encrypted volumes. It is the security-sensitive external-command surface outside
+            charly core. The deploy-model
             around it — ResolvedBindMount / ResolveVolumeBacking (sdk/deploykit/deploy_volume.go),
             the merged project and per-host read the plan uses (loadEncDeployConfig, candy/plugin-pod/enc_cmd.go), the path/probe
             helpers, and the credential store — is sdk/deploykit + plugin-side, and the enc shim
