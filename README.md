@@ -49,7 +49,7 @@ plugin candy in a project that uses encrypted volumes:
 - `candy/plugin-enc/` — the plugin module: `enc.go` (provider +
   `NewProvider()`/`NewMeta()` + the gocryptfs mechanics), `schema/enc.cue` (the
   served declaration surface), `cmd/serve/main.go`.
-- `charly.yml` — the root project manifest (`discover: candy`).
+- `charly.yml` — the root project manifest (`discover: candy`, `plugin:`).
 - `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 
 ## Related

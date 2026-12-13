@@ -2,8 +2,9 @@
 
 Standalone plugin repo for the `enc` capability (`verb:enc`). The plugin is a Go
 module at `candy/plugin-enc/` (module path
-`github.com/opencharly/plugin-enc/candy/plugin-enc`); the root `charly.yml` only
-declares `discover: candy` so the repo is a project and its candy is scanned.
+`github.com/opencharly/plugin-enc/candy/plugin-enc`); the root `charly.yml`
+declares `discover: candy`, so the repo is a project and
+its candy is scanned, and in `plugin:` the plugins its documents use.
 
 Canonical files:
 
